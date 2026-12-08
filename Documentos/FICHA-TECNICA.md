@@ -10,7 +10,7 @@ Nombre del proyecto: Aurea
 
 Tipo de proyecto: Sitio web comercial / tienda online informativa
 
-Estado: En desarrollo
+Estado: Estado de la ficha técnica: Documento en elaboración. La estructura general se encuentra desarrollada, aunque algunos apartados permanecen pendientes de definición y podrán actualizarse a medida que avance el proyecto.
 
 Versión del documento: 1.0
 
@@ -204,7 +204,7 @@ Elementos complementarios:
 
 \- Menú de navegación.
 
-\- Acceso al carrito 
+\- Acceso al carrito
 
 \- Información de contacto.
 
@@ -283,8 +283,4 @@ Diseño de escritorio: Por definir.
 
 
 Diseño para dispositivos móviles: Por definir.
-
-
-
-
 
