@@ -1,34 +1,42 @@
 Descripción del proyecto
 
 
-Aurea es una propuesta de tienda online de uñas press-on. Su página web busca presentar diseños disponibles, brindar información sobre los productos y facilitar el contacto y la compra.
+
+&#x20;AUREA - Press on nails
+
+
+
+AUREA es una propuesta de tienda online de uñas press on: reutilizables y de colocación rápida, para lucir tus uñas sin pasar horas en un salón.
+
+
+
 Objetivo
-Desarrollar una página web estética, sencilla y funcional que permita conocer los diseños, consultar información y realizar pedidos mediante WhatsApp.
-Identidad visual
-La propuesta utiliza una estética elegante y minimalista, con tonos rosa viejo, beige y rojo profundo.
+
+Desarrollar una página web sencilla y funcional que presente los diseños, informe sobre los productos y facilite la compra.
 
 
 
-Ficha informativa del proyecto
+&#x20;Qué vas a encontrar
 
-3. Público objetivo
-La página está dirigida principalmente a personas interesadas en el cuidado y la estética de sus uñas, que buscan diseños variados, comodidad y opciones que se adapten a sus gustos y necesidades.
+\- Diseños elegantes, casuales y de fantasía
 
-4. Necesidad que busca satisfacer
-Aurea busca facilitar el acceso a uñas postizas reutilizables, ofreciendo una alternativa para quienes desean cambiar el aspecto de sus uñas de manera rápida, sin depender de turnos ni visitas frecuentes a un salón.
+\- Diseños personalizados a pedido
 
-5. Productos y servicios
-- Uñas press-on con diseños disponibles.
-- Opciones de diseños personalizados.
-- Orientación para identificar las medidas adecuadas de cada uña.
-- Información sobre el uso y cuidado de los productos.
+\- Guía para medir tus uñas
 
-6. Funcionalidades principales del sitio
-- Catálogo para visualizar los diseños disponibles.
-- Sección informativa sobre cómo tomar las medidas.
-- Presentación del emprendimiento.
-- Preguntas frecuentes.
-- Acceso a consultas y pedidos mediante WhatsApp.
+\- Preguntas frecuentes
 
-7. Propósito general
-Desarrollar una plataforma sencilla e informativa que permita presentar el emprendimiento Aurea, acercar sus productos a potenciales clientes y facilitar el proceso de consulta y compra.
+\- Compra por WhatsApp
+
+
+
+Estilo visual
+
+Elegante, cálido y sencillo, en tonos rosa viejo, beige y rojo profundo.
+
+
+
+Estado del proyecto
+
+En desarrollo, como práctica de un curso. Las imágenes son de referencia.
+
