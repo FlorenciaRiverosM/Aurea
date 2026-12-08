@@ -2,5 +2,5 @@ Identidad visual de Aurea
 
 
 
-La identidad visual de Aurea busca transmitir elegancia, delicadeza y sencillez mediante una combinación de colores suaves, tipografías refinadas y una presentación minimalista.
+Aurea utiliza una estética minimalista y elegante, con tonos neutros, detalles dorados y tipografías clásicas que refuerzan su identidad.
 
